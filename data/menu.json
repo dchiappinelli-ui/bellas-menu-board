@@ -1,6 +1,160 @@
 {
-  "synced_at": "2026-11-30T13:23:12.025476+00:00",
+  "synced_at": "2026-12-01T20:52:40.430614+00:00",
   "menu": {
+    "SPECIALTY DRINKS": [
+      {
+        "name": "Blended Nitro Coffee",
+        "price": 6.95,
+        "description": "Blended Nitro Coffee offers a smooth flavor profile complemented by a rich aroma. Perfectly crafted for a premium coffee experience."
+      },
+      {
+        "name": "Latte",
+        "price": 6.5,
+        "description": ""
+      },
+      {
+        "name": "Lemonade Refresher",
+        "price": 5.75,
+        "description": "A refreshing blend of smart fruit lemonade, served chilled to quench your thirst with a burst of natural sweetness and hydration."
+      },
+      {
+        "name": "Mixed Berry Smoothie",
+        "price": 9.85,
+        "description": "Berry smoothie"
+      },
+      {
+        "name": "Star Fruit / Passion Fruit / Mango Refresher",
+        "price": 5.75,
+        "description": "A vibrant blend of star fruit, passion fruit, and mango, creating a refreshing and revitalizing beverage that tantalizes the taste buds with its tropical, slightly tangy notes."
+      },
+      {
+        "name": "Strawberry Acai Refresher",
+        "price": 5.75,
+        "description": "A vibrant blend of ripe strawberries and exotic acai berries, creating a refreshing and revitalizing beverage that tantalizes the taste buds with its fruity and slightly tangy notes."
+      },
+      {
+        "name": "Tropical Sunrise Smoothie",
+        "price": 9.85,
+        "description": ""
+      },
+      {
+        "name": "Watermelon Refresher",
+        "price": 5.75,
+        "description": "A revitalizing blend of smart fruit watermelon, served chilled to quench your thirst with a burst of natural sweetness and hydration."
+      }
+    ],
+    "BREAD": [
+      {
+        "name": "Anthony Loaf",
+        "price": 11.0,
+        "description": ""
+      },
+      {
+        "name": "Bagel Fresh 4 Pack",
+        "price": 10.95,
+        "description": ""
+      },
+      {
+        "name": "Brioche Hamburger Buns",
+        "price": 7.95,
+        "description": ""
+      },
+      {
+        "name": "Brioche Hot Dog Bun",
+        "price": 11.95,
+        "description": ""
+      },
+      {
+        "name": "Brioche Loaf",
+        "price": 16.95,
+        "description": ""
+      },
+      {
+        "name": "Ciabatta Rolls",
+        "price": 2.0,
+        "description": ""
+      },
+      {
+        "name": "Cinnamon Raisin Babka",
+        "price": 7.95,
+        "description": ""
+      },
+      {
+        "name": "Classic Sourdough Bread",
+        "price": 11.95,
+        "description": "This classic sourdough bread features a crispy, golden crust and a tangy, rich flavor, crafted through traditional artisanal baking methods. Perfect for sandwiches or as a side to your favorite meals."
+      },
+      {
+        "name": "Cranberry Walnut Sourdough",
+        "price": 14.0,
+        "description": "This Cranberry Walnut Sourdough features a tangy-sweet flavor with a nutty profile, complemented by a crispy, golden crust. Perfect for artisanal bread lovers seeking a hearty and flavorful loaf."
+      },
+      {
+        "name": "Croissant Loaf",
+        "price": 22.0,
+        "description": ""
+      },
+      {
+        "name": "Everything Sourdough",
+        "price": 12.99,
+        "description": ""
+      },
+      {
+        "name": "Everything Sourdough Bagel",
+        "price": 2.95,
+        "description": ""
+      },
+      {
+        "name": "Focaccia Square",
+        "price": 6.0,
+        "description": ""
+      },
+      {
+        "name": "French Baguette",
+        "price": 6.95,
+        "description": ""
+      },
+      {
+        "name": "Half Cinnamon Raisin Babka",
+        "price": 14.0,
+        "description": ""
+      },
+      {
+        "name": "Half Croissant Loaf",
+        "price": 11.99,
+        "description": "The Half Croissant Loaf offers a flaky texture and buttery flavor, perfect for both sweet and savory recipes. Enjoy its versatility in sandwiches, French toast, or as a standalone treat."
+      },
+      {
+        "name": "Irish Soda Bread",
+        "price": 11.99,
+        "description": ""
+      },
+      {
+        "name": "Italian Farfale",
+        "price": 4.75,
+        "description": ""
+      },
+      {
+        "name": "Olive Sourdough",
+        "price": 12.95,
+        "description": ""
+      },
+      {
+        "name": "Prosciutto Baguette",
+        "price": 6.99,
+        "description": ""
+      },
+      {
+        "name": "Sourdough Bagel",
+        "price": 2.95,
+        "description": ""
+      },
+      {
+        "name": "Sourdough Pretzel",
+        "price": 6.75,
+        "description": ""
+      }
+    ],
     "GOURMET PASTRY": [
       {
         "name": "$10 Bag Too Good",
@@ -10,7 +164,7 @@
       {
         "name": "Almond Maple Croissant",
         "price": 6.95,
-        "description": "Chef's Favorite"
+        "description": "A hand-shaped sourdough croissant with flaky layers, rolled with house-made almond paste and maple. It bakes to a crisp, golden finish with a tender interior."
       },
       {
         "name": "Apple Cinnamon Pull Apart",
@@ -50,7 +204,7 @@
       {
         "name": "Butter Croissant",
         "price": 5.95,
-        "description": "WORLD CLASS"
+        "description": "A buttery croissant with delicate flaky layers and a golden-brown crust, made with sourdough for a subtle tang."
       },
       {
         "name": "Cake Pop",
@@ -150,11 +304,6 @@
       {
         "name": "Pumpkin Pie Slice",
         "price": 5.95,
-        "description": ""
-      },
-      {
-        "name": "Pumpkin Spice Morning Bun",
-        "price": 6.95,
         "description": ""
       },
       {
@@ -279,7 +428,7 @@
       {
         "name": "Build-A-Sourdough Bagel",
         "price": 3.25,
-        "description": "SOURDOUGH BAGEL / CROISSANT OR CLASSIC SOURDOUGH BREAD, ADD PROTEIN, CREAM CHEESE, BUTTER, AVOCADO, EGG, BACON, SWISS, AMERICAN, TOMATO, BASIL, ARUGULA"
+        "description": "Choose a sourdough bagel or an everything sourdough bagel as the base for your customized order. Select flavors and personalized toppings to suit your preferences. Each bagel is freshly baked."
       },
       {
         "name": "Cannoli Croissant",
@@ -345,160 +494,6 @@
         "name": "Turkey and Swiss Sourdough Sandwich",
         "price": 12.95,
         "description": "The Turkey and Swiss Sourdough Sandwich features a savory combination of premium turkey and melted Swiss cheese, pressed to perfection on crispy sourdough bread. Enjoy this deliciously hot and satisfying meal option anytime."
-      }
-    ],
-    "BREAD": [
-      {
-        "name": "Anthony Loaf",
-        "price": 11.0,
-        "description": ""
-      },
-      {
-        "name": "Bagel Fresh 4 Pack",
-        "price": 10.95,
-        "description": ""
-      },
-      {
-        "name": "Brioche Hamburger Buns",
-        "price": 7.95,
-        "description": ""
-      },
-      {
-        "name": "Brioche Hot Dog Bun",
-        "price": 11.95,
-        "description": ""
-      },
-      {
-        "name": "Brioche Loaf",
-        "price": 16.95,
-        "description": ""
-      },
-      {
-        "name": "Ciabatta Rolls",
-        "price": 2.0,
-        "description": ""
-      },
-      {
-        "name": "Cinnamon Raisin Babka",
-        "price": 7.95,
-        "description": ""
-      },
-      {
-        "name": "Classic Sourdough Bread",
-        "price": 11.95,
-        "description": "This classic sourdough bread features a crispy, golden crust and a tangy, rich flavor, crafted through traditional artisanal baking methods. Perfect for sandwiches or as a side to your favorite meals."
-      },
-      {
-        "name": "Cranberry Walnut Sourdough",
-        "price": 14.0,
-        "description": "This Cranberry Walnut Sourdough features a tangy-sweet flavor with a nutty profile, complemented by a crispy, golden crust. Perfect for artisanal bread lovers seeking a hearty and flavorful loaf."
-      },
-      {
-        "name": "Croissant Loaf",
-        "price": 22.0,
-        "description": ""
-      },
-      {
-        "name": "Everything Sourdough",
-        "price": 12.99,
-        "description": ""
-      },
-      {
-        "name": "Everything Sourdough Bagel",
-        "price": 2.95,
-        "description": ""
-      },
-      {
-        "name": "Focaccia Square",
-        "price": 6.0,
-        "description": ""
-      },
-      {
-        "name": "French Baguette",
-        "price": 6.95,
-        "description": ""
-      },
-      {
-        "name": "Half Cinnamon Raisin Babka",
-        "price": 14.0,
-        "description": ""
-      },
-      {
-        "name": "Half Croissant Loaf",
-        "price": 11.99,
-        "description": "The Half Croissant Loaf offers a flaky texture and buttery flavor, perfect for both sweet and savory recipes. Enjoy its versatility in sandwiches, French toast, or as a standalone treat."
-      },
-      {
-        "name": "Irish Soda Bread",
-        "price": 11.99,
-        "description": ""
-      },
-      {
-        "name": "Italian Farfale",
-        "price": 4.75,
-        "description": ""
-      },
-      {
-        "name": "Olive Sourdough",
-        "price": 12.95,
-        "description": ""
-      },
-      {
-        "name": "Prosciutto Baguette",
-        "price": 6.99,
-        "description": ""
-      },
-      {
-        "name": "Sourdough Bagel",
-        "price": 2.95,
-        "description": ""
-      },
-      {
-        "name": "Sourdough Pretzel",
-        "price": 6.75,
-        "description": ""
-      }
-    ],
-    "SPECIALTY DRINKS": [
-      {
-        "name": "Blended Nitro Coffee",
-        "price": 6.95,
-        "description": "Blended Nitro Coffee offers a smooth flavor profile complemented by a rich aroma. Perfectly crafted for a premium coffee experience."
-      },
-      {
-        "name": "Latte",
-        "price": 6.5,
-        "description": ""
-      },
-      {
-        "name": "Lemonade Refresher",
-        "price": 5.75,
-        "description": "A refreshing blend of smart fruit lemonade, served chilled to quench your thirst with a burst of natural sweetness and hydration."
-      },
-      {
-        "name": "Mixed Berry Smoothie",
-        "price": 9.85,
-        "description": "Berry smoothie"
-      },
-      {
-        "name": "Star Fruit / Passion Fruit / Mango Refresher",
-        "price": 5.75,
-        "description": "A vibrant blend of star fruit, passion fruit, and mango, creating a refreshing and revitalizing beverage that tantalizes the taste buds with its tropical, slightly tangy notes."
-      },
-      {
-        "name": "Strawberry Acai Refresher",
-        "price": 5.75,
-        "description": "A vibrant blend of ripe strawberries and exotic acai berries, creating a refreshing and revitalizing beverage that tantalizes the taste buds with its fruity and slightly tangy notes."
-      },
-      {
-        "name": "Tropical Sunrise Smoothie",
-        "price": 9.85,
-        "description": ""
-      },
-      {
-        "name": "Watermelon Refresher",
-        "price": 5.75,
-        "description": "A revitalizing blend of smart fruit watermelon, served chilled to quench your thirst with a burst of natural sweetness and hydration."
       }
     ]
   }
