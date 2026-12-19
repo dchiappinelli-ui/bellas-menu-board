@@ -1,98 +1,6 @@
 {
-  "synced_at": "2026-12-18T09:25:34.001670+00:00",
+  "synced_at": "2026-12-19T09:02:59.065621+00:00",
   "menu": {
-    "ARTISAN SANDWICHES": [
-      {
-        "name": "Avocado Toast",
-        "price": 12.95,
-        "description": "AVOCADO TOAST ON HOUSE SOURDOUGH, ADD PROTEIN"
-      },
-      {
-        "name": "Bella's Ricotta Bruschetta",
-        "price": 14.0,
-        "description": "SOURDOUGH PREMIUM IMPASTATA RICOTTA, OLIVE OIL, HOUSE SEASONING, SEA SALT, ROASTED VEGETABLES"
-      },
-      {
-        "name": "Bellas Chicken BTB Panini",
-        "price": 16.95,
-        "description": "GRILLED CHICKEN, BURRATA, TOMATO, BASIL PESTO, BALSAMIC MAYO ON FOCACCIA"
-      },
-      {
-        "name": "Brunch Bliss",
-        "price": 16.95,
-        "description": "SMOKED SALMON, AVOCADO, CREAM CHEESE ON A ROUND EVERYTHING SEEDED CROISSANT"
-      },
-      {
-        "name": "Build-A-Sourdough Bagel",
-        "price": 3.25,
-        "description": "Choose a sourdough bagel or an everything sourdough bagel as the base for your customized order. Select flavors and personalized toppings to suit your preferences. Each bagel is freshly baked."
-      },
-      {
-        "name": "Cannoli Croissant",
-        "price": 10.95,
-        "description": ""
-      },
-      {
-        "name": "Caprese Croissant",
-        "price": 13.25,
-        "description": "CROISSANT, TOMATO, BASIL, BURRATA, BALSAMIC GLAZE, EVOO"
-      },
-      {
-        "name": "Crobec",
-        "price": 12.95,
-        "description": "CROISSANT BACON EGG & CHEESE"
-      },
-      {
-        "name": "Ham & Cheese Delux",
-        "price": 14.95,
-        "description": "HONEY HAM, SWISS, ARUGULA, TOMATO, CROISSANT"
-      },
-      {
-        "name": "Ham and Swiss Sourdough (Grab and Go)",
-        "price": 11.75,
-        "description": ""
-      },
-      {
-        "name": "Ham and Swiss Sourdough Sandwich",
-        "price": 12.99,
-        "description": "The Ham and Swiss Sourdough Sandwich features a savory combination of premium ham and melted Swiss cheese, pressed to perfection on crispy sourdough bread. Enjoy this deliciously hot and satisfying meal option anytime."
-      },
-      {
-        "name": "Mediterranean Bliss",
-        "price": 19.65,
-        "description": "BURRATA, PROSCIUTTO, ARUGULA, PESTO, BALSAMIC GLAZE ON TOASTED SOURDOUGH"
-      },
-      {
-        "name": "Pesto Grilled Cheese",
-        "price": 11.95,
-        "description": ""
-      },
-      {
-        "name": "Sausage Egg & Cheese Brioche Bun",
-        "price": 10.95,
-        "description": ""
-      },
-      {
-        "name": "The Cran-Walnut Chicken Sourdough",
-        "price": 13.45,
-        "description": "HOUSE-MADE CHICKEN SALAD MADE WITH ROASTED CHICKEN, SERVED ON OUR AWARD-WINNING CRANBERRY WALNUT SOURDOUGH BREAD"
-      },
-      {
-        "name": "Turkey Club",
-        "price": 16.0,
-        "description": "ROASTED TURKEY, APPLEWOOD SMOKED BACON, LETTUCE, TOMATO, AND MAYO ON OUR FRESHLY BAKED SOURDOUGH BREAD."
-      },
-      {
-        "name": "Turkey and Swiss Sourdough (Grab and Go)",
-        "price": 11.75,
-        "description": ""
-      },
-      {
-        "name": "Turkey and Swiss Sourdough Sandwich",
-        "price": 12.95,
-        "description": "The Turkey and Swiss Sourdough Sandwich features a savory combination of premium turkey and melted Swiss cheese, pressed to perfection on crispy sourdough bread. Enjoy this deliciously hot and satisfying meal option anytime."
-      }
-    ],
     "BREAD": [
       {
         "name": "Anthony Loaf",
@@ -494,6 +402,98 @@
         "name": "Vanilla French Cruller",
         "price": 3.75,
         "description": ""
+      }
+    ],
+    "ARTISAN SANDWICHES": [
+      {
+        "name": "Avocado Toast",
+        "price": 12.95,
+        "description": "AVOCADO TOAST ON HOUSE SOURDOUGH, ADD PROTEIN"
+      },
+      {
+        "name": "Bella's Ricotta Bruschetta",
+        "price": 14.0,
+        "description": "SOURDOUGH PREMIUM IMPASTATA RICOTTA, OLIVE OIL, HOUSE SEASONING, SEA SALT, ROASTED VEGETABLES"
+      },
+      {
+        "name": "Bellas Chicken BTB Panini",
+        "price": 16.95,
+        "description": "GRILLED CHICKEN, BURRATA, TOMATO, BASIL PESTO, BALSAMIC MAYO ON FOCACCIA"
+      },
+      {
+        "name": "Brunch Bliss",
+        "price": 16.95,
+        "description": "SMOKED SALMON, AVOCADO, CREAM CHEESE ON A ROUND EVERYTHING SEEDED CROISSANT"
+      },
+      {
+        "name": "Build-A-Sourdough Bagel",
+        "price": 3.25,
+        "description": "Choose a sourdough bagel or an everything sourdough bagel as the base for your customized order. Select flavors and personalized toppings to suit your preferences. Each bagel is freshly baked."
+      },
+      {
+        "name": "Cannoli Croissant",
+        "price": 10.95,
+        "description": ""
+      },
+      {
+        "name": "Caprese Croissant",
+        "price": 13.25,
+        "description": "CROISSANT, TOMATO, BASIL, BURRATA, BALSAMIC GLAZE, EVOO"
+      },
+      {
+        "name": "Crobec",
+        "price": 12.95,
+        "description": "CROISSANT BACON EGG & CHEESE"
+      },
+      {
+        "name": "Ham & Cheese Delux",
+        "price": 14.95,
+        "description": "HONEY HAM, SWISS, ARUGULA, TOMATO, CROISSANT"
+      },
+      {
+        "name": "Ham and Swiss Sourdough (Grab and Go)",
+        "price": 11.75,
+        "description": ""
+      },
+      {
+        "name": "Ham and Swiss Sourdough Sandwich",
+        "price": 12.99,
+        "description": "The Ham and Swiss Sourdough Sandwich features a savory combination of premium ham and melted Swiss cheese, pressed to perfection on crispy sourdough bread. Enjoy this deliciously hot and satisfying meal option anytime."
+      },
+      {
+        "name": "Mediterranean Bliss",
+        "price": 19.65,
+        "description": "BURRATA, PROSCIUTTO, ARUGULA, PESTO, BALSAMIC GLAZE ON TOASTED SOURDOUGH"
+      },
+      {
+        "name": "Pesto Grilled Cheese",
+        "price": 11.95,
+        "description": ""
+      },
+      {
+        "name": "Sausage Egg & Cheese Brioche Bun",
+        "price": 10.95,
+        "description": ""
+      },
+      {
+        "name": "The Cran-Walnut Chicken Sourdough",
+        "price": 13.45,
+        "description": "HOUSE-MADE CHICKEN SALAD MADE WITH ROASTED CHICKEN, SERVED ON OUR AWARD-WINNING CRANBERRY WALNUT SOURDOUGH BREAD"
+      },
+      {
+        "name": "Turkey Club",
+        "price": 16.0,
+        "description": "ROASTED TURKEY, APPLEWOOD SMOKED BACON, LETTUCE, TOMATO, AND MAYO ON OUR FRESHLY BAKED SOURDOUGH BREAD."
+      },
+      {
+        "name": "Turkey and Swiss Sourdough (Grab and Go)",
+        "price": 11.75,
+        "description": ""
+      },
+      {
+        "name": "Turkey and Swiss Sourdough Sandwich",
+        "price": 12.95,
+        "description": "The Turkey and Swiss Sourdough Sandwich features a savory combination of premium turkey and melted Swiss cheese, pressed to perfection on crispy sourdough bread. Enjoy this deliciously hot and satisfying meal option anytime."
       }
     ]
   }
