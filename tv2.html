@@ -157,6 +157,20 @@
   .promo-slide h2 em{ color:var(--gold); font-style:normal; }
   /* expressive typography: mixed sizes/styles to make one word the hero */
   .promo-slide.expressive{ padding:28px 24px; }
+  /* photo ad slides */
+  .photo-slide img{ position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; }
+  .ph-ad{
+    position:absolute; left:0; right:0; bottom:0; padding:110px 26px 28px;
+    background:linear-gradient(0deg, rgba(10,7,4,0.92) 30%, rgba(10,7,4,0.6) 62%, transparent);
+  }
+  .ph-kicker{
+    font-family:'Caveat', cursive; font-weight:600; font-size:min(42px, 2.2vw); line-height:1;
+    color:var(--gold-soft);
+  }
+  .ph-head{
+    font-family:'Fraunces', serif; font-weight:700; font-size:min(54px, 2.8vw); line-height:1.05;
+    color:var(--cream); margin-top:6px;
+  }
   /* review + social slide */
   .r-stars{ display:flex; gap:6px; margin:6px 0 4px; }
   .r-star{ filter:drop-shadow(0 2px 6px rgba(228,200,102,0.35)); }
@@ -181,8 +195,8 @@
   }
   .q-quote em{ font-style:italic; color:var(--gold); }
   .q-attrib{
-    margin-top:18px; font-family:'Inter', sans-serif; font-weight:800; font-size:17px;
-    letter-spacing:4px; text-transform:uppercase; color:var(--gold-soft);
+    margin-top:20px; font-family:'Inter', sans-serif; font-weight:800; font-size:min(36px, 1.9vw);
+    letter-spacing:2px; text-transform:uppercase; color:var(--gold-soft); white-space:nowrap;
   }
   .q-rule{ width:70px; height:3px; background:var(--gold); margin:30px 0 22px; }
   .q-watch{
@@ -453,13 +467,26 @@ const mediaProgressBar = document.querySelector('#mediaProgress .bar');
 
 // Build slide list, interleaving videos and promos so it's not four videos
 // in a row then three promos in a row.
-const slidePlan = [];
-const videoNums = [1, 2, 3, 4];
-let vi = 0, pi = 0;
-while (vi < videoNums.length || pi < PROMOS.length) {
-  if (vi < videoNums.length) slidePlan.push({ type: 'video', n: videoNums[vi++] });
-  if (pi < PROMOS.length) slidePlan.push({ type: 'promo', promo: PROMOS[pi++] });
-}
+// Play order for the media panel. To change it, edit this list: a video is
+// videos/panel-N.mp4, a photo is a file in photos/ (cropped tall, 900x1230).
+const video_ = n => ({ type: 'video', n });
+// badge: optional sticker text in the corner, e.g. 'NEW' or 'SPECIAL'.
+const photo_ = (file, kicker, title, badge) => ({ type: 'photo', file, kicker, title, badge });
+const promo_ = i => ({ type: 'promo', promo: PROMOS[i] });
+const slidePlan = [
+  video_(1),
+  photo_('santa-croissants', 'Holiday treat', 'Santa Hat Croissants', 'NEW'),
+  promo_(0),
+  video_(3),
+  photo_('snowman-macaron', 'Sweet little', 'Snowman Macarons'),
+  photo_('blueberry-muffins', 'Crumb-topped', 'Blueberry Muffins'),
+  promo_(1),
+  video_(4),
+  photo_('cinnamon-buns', 'Iced & gooey', 'Cinnamon Buns'),
+  photo_('meatball-sandwich', 'Current special', 'Meatball Sandwich', 'SPECIAL'),
+  promo_(2),
+  photo_('ham-sandwich', 'Current special', 'Italian Combo on Fresh Ciabatta', 'SPECIAL'),
+];
 
 const slides = slidePlan.map((plan, i) => {
   const el = document.createElement('div');
@@ -531,6 +558,15 @@ const slides = slidePlan.map((plan, i) => {
 
     mediaStage.appendChild(el);
     return { el, dot, video, duration: 13000, isVideo: true };
+  } else if (plan.type === 'photo') {
+    el.className = 'media-slide photo-slide' + (i === 0 ? ' active' : '');
+    el.innerHTML = `
+      <img src="photos/${plan.file}.jpg" alt="${plan.title}">
+      <div class="ph-ad"><div class="ph-kicker">${plan.kicker}</div><div class="ph-head">${plan.title}</div></div>
+      ${plan.badge ? `<div class="new-badge">${plan.badge}</div>` : ''}
+    `;
+    mediaStage.appendChild(el);
+    return { el, dot, video: null, duration: 7000, isVideo: false };
   } else {
     const p = plan.promo;
     el.className = 'media-slide promo-slide' + (p.expressive ? ' expressive' : '') + (i === 0 ? ' active' : '');
