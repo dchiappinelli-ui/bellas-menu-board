@@ -236,6 +236,12 @@
   .x-rule i:nth-child(1){ background:#C8323C; }
   .x-rule i:nth-child(2){ background:var(--cream); }
   .x-rule i:nth-child(3){ background:#4A5FB0; }
+  .c-car{ margin-top:22px; flex-shrink:0; max-width:100%; }
+  .c-follow{ font-family:'Fraunces', serif; font-weight:800; font-size:min(78px, 4vw); line-height:1.05; color:var(--cream); }
+  .c-follow em{ color:var(--gold); }
+  .c-handle .s-ico{ width:60px; height:60px; }
+  .c-handle .s-ico svg{ width:36px; height:36px; }
+  .c-handle .s-handle{ font-size:min(46px, 2.35vw); }
   .x-vetrow{ display:flex; align-items:center; gap:14px; }
   .x-flag{ flex-shrink:0; filter:drop-shadow(0 2px 6px rgba(0,0,0,0.45)); }
   .x-vet{
@@ -459,6 +465,23 @@ const PROMOS = [
       +   '<span class="s-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.7 2.1 4.5 4.9 4.8v3.1c-1.8 0-3.5-.6-4.9-1.6v6.4c0 3.5-2.9 6.3-6.4 6.3S3.8 19.2 3.8 15.7s2.9-6.3 6.4-6.3c.4 0 .8 0 1.2.1v3.2c-.4-.1-.8-.2-1.2-.2-1.8 0-3.2 1.4-3.2 3.2s1.4 3.2 3.2 3.2 3.3-1.4 3.3-3.2V3h3.1z"/></svg></span>'
       + '</div><div class="s-handle">@bellasbakeshop</div></div>',
   },
+  {
+    // Bella's Cars & Coffee car show
+    expressive:
+      '<div class="x-script">Bella\'s</div>'
+      + '<div class="x-big">Cars &amp;</div>'
+      + '<div class="x-big x-italic">Coffee</div>'
+      + '<svg class="c-car" viewBox="0 0 220 84" width="220" height="84" fill="none" stroke="#E4C866" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+      +   '<path d="M32 62H16c-5 0-8-3-8-8v-7c0-6 4-9 11-10l37-5c13-13 25-20 45-20 22 0 35 7 49 21l43 7c11 2 19 7 19 16 0 4-3 6-8 6h-14M70 62h80"/>'
+      +   '<path d="M70 31c10-10 19-14 32-14v15zM112 17c13 0 23 5 33 15h-33z"/>'
+      +   '<circle cx="51" cy="62" r="16"/><circle cx="51" cy="62" r="4"/><circle cx="169" cy="62" r="16"/><circle cx="169" cy="62" r="4"/>'
+      + '</svg>'
+      + '<div class="q-rule"></div>'
+      + '<div class="c-follow">Follow our<br><em>Instagram!</em></div>'
+      + '<div class="s-row c-handle"><div class="s-icons">'
+      +   '<span class="s-ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></span>'
+      + '</div><div class="s-handle">@bellasbakeshopny</div></div>',
+  },
 ];
 
 const mediaStage = document.getElementById('mediaStage');
@@ -473,20 +496,24 @@ const video_ = n => ({ type: 'video', n });
 // badge: optional sticker text in the corner, e.g. 'NEW' or 'SPECIAL'.
 const photo_ = (file, kicker, title, badge) => ({ type: 'photo', file, kicker, title, badge });
 const promo_ = i => ({ type: 'promo', promo: PROMOS[i] });
+// To rest a slide without deleting it, wrap it in sleep( ). To bring it back,
+// remove the wrapper, e.g. sleep(video_(1)) -> video_(1).
+const sleep = slide => { slide.asleep = true; return slide; };
 const slidePlan = [
   video_(1),
-  photo_('santa-croissants', 'Holiday treat', 'Santa Hat Croissants', 'NEW'),
+  sleep(photo_('santa-croissants', 'Holiday treat', 'Santa Hat Croissants', 'NEW')),
   promo_(0),
   video_(3),
-  photo_('snowman-macaron', 'Sweet little', 'Snowman Macarons'),
+  promo_(3),   // Cars & Coffee
+  sleep(photo_('snowman-macaron', 'Sweet little', 'Snowman Macarons')),
   photo_('blueberry-muffins', 'Crumb-topped', 'Blueberry Muffins'),
   promo_(1),
   video_(4),
   photo_('cinnamon-buns', 'Iced & gooey', 'Cinnamon Buns'),
-  photo_('meatball-sandwich', 'Current special', 'Meatball Sandwich', 'SPECIAL'),
+  sleep(photo_('meatball-sandwich', 'Current special', 'Meatball Sandwich', 'SPECIAL')),
   promo_(2),
-  photo_('ham-sandwich', 'Current special', 'Italian Combo on Fresh Ciabatta', 'SPECIAL'),
-];
+  sleep(photo_('ham-sandwich', 'Current special', 'Italian Combo on Fresh Ciabatta', 'SPECIAL')),
+].filter(slide => !slide.asleep);
 
 const slides = slidePlan.map((plan, i) => {
   const el = document.createElement('div');
